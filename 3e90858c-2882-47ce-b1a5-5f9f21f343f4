@@ -1,0 +1,6 @@
+{
+  "name": "SMS Box",
+  "description": "SMS inbox reader with Supabase sync and SQL Editor table setup integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
